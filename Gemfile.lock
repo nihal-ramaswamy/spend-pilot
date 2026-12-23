@@ -97,6 +97,11 @@ GEM
     drb (2.3.2)
     erb (6.1.0)
     erubi (1.13.1)
+    factory_bot (6.7.0)
+      activesupport (>= 7.0.0)
+    factory_bot_rails (6.5.1)
+      factory_bot (~> 6.5)
+      railties (>= 6.1.0)
     ffi (1.17.4-aarch64-linux-gnu)
     ffi (1.17.4-aarch64-linux-musl)
     ffi (1.17.4-arm-linux-gnu)
@@ -323,6 +328,7 @@ DEPENDENCIES
   brakeman
   bundler-audit
   debug
+  factory_bot_rails (~> 6.5)
   image_processing (~> 2.0, >= 2.0.3)
   pg (~> 1.1)
   puma (>= 5.0)
