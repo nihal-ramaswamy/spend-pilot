@@ -30,4 +30,29 @@
 
 # Ignore key files for decrypting credentials and more.
 /config/*.key
+/config/credentials/*.key
+*.pem
 
+# Ignore gems installed inside the project.
+/vendor/bundle
+
+# Ignore test output.
+/coverage/
+/spec/examples.txt
+
+# Ignore local database dumps.
+*.dump
+
+# Ignore personal Docker Compose overrides.
+/compose.override.yaml
+/compose.override.yml
+
+# Ignore macOS and editor files.
+.DS_Store
+.idea/
+.vscode/
+.zed/
+*.swp
+
+# Ignore personal Claude Code settings.
+/.claude/settings.local.json
